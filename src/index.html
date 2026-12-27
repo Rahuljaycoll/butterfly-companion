@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../node_modules/three/build/three.module.js",
+        "three/addons/": "./vendor/three/",
+        "@pixiv/three-vrm": "../node_modules/@pixiv/three-vrm/lib/three-vrm.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene-canvas"></canvas>
+  <canvas id="glitch-canvas"></canvas>
+  <canvas id="particles-canvas"></canvas>
+  <div id="fx-layer"></div>
+  <div id="speech-bubble" aria-live="polite"></div>
+  <div id="notification-popup" role="status" aria-live="polite"></div>
+  <div id="onboarding-panel" role="dialog" aria-label="Welcome"></div>
+  <div id="settings-panel" role="dialog" aria-label="Companion settings"></div>
+  <canvas id="debug-canvas"></canvas>
+  <div id="debug-hud"></div>
+  <div id="error-banner"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

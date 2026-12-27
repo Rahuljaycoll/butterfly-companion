@@ -1,0 +1,22 @@
+export const SIT_EXPRESSIONS = [
+  { id: 'soft_smile',    duration: 3.6, values: { happy: 0.45 } },
+  { id: 'big_happy',     duration: 3.2, values: { happy: 0.95 } },
+  { id: 'happy_wink_l',  duration: 2.6, values: { happy: 0.65, blinkLeft: 0.95 } },
+  { id: 'happy_wink_r',  duration: 2.6, values: { happy: 0.65, blinkRight: 0.95 } },
+  { id: 'sleepy',        duration: 4.0, values: { relaxed: 0.72, blink: 0.52 } },
+  { id: 'yawn',          duration: 3.0, values: { blink: 0.88, oh: 0.82, aa: 0.25 } },
+  { id: 'surprised',     duration: 2.5, values: { surprised: 0.85, oh: 0.35 } },
+  { id: 'curious',       duration: 3.4, values: { surprised: 0.34, ou: 0.38 } },
+  { id: 'pout',          duration: 3.6, values: { angry: 0.42, ou: 0.58 } },
+  { id: 'grumpy',        duration: 3.0, values: { angry: 0.72, ih: 0.25 } },
+  { id: 'shy_smile',     duration: 3.8, values: { happy: 0.55, relaxed: 0.48 } },
+  { id: 'sad_puppy',     duration: 3.5, values: { sad: 0.68, ou: 0.2 } },
+  { id: 'thinking',      duration: 3.6, values: { ih: 0.32, sad: 0.18, blinkLeft: 0.18 } },
+  { id: 'giggle',        duration: 2.8, values: { happy: 0.85, ee: 0.52, blink: 0.72 } },
+  { id: 'whisper_o',     duration: 2.6, values: { oh: 0.68, surprised: 0.38 } },
+  { id: 'smug_grin',     duration: 3.4, values: { happy: 0.6, angry: 0.24, ee: 0.24 } },
+  { id: 'calm_zen',      duration: 4.0, values: { relaxed: 0.88, blink: 0.9 } },
+  { id: 'oops',          duration: 2.7, values: { ee: 0.55, sad: 0.38, blinkRight: 0.35 } },
+  { id: 'tiny_hum',      duration: 3.2, values: { aa: 0.32, happy: 0.38 } },
+  { id: 'dramatic_sigh', duration: 3.5, values: { sad: 0.45, oh: 0.38, blink: 0.65 } }
+];
