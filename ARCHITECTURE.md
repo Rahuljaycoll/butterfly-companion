@@ -326,12 +326,14 @@ butterfly-companion/
 ├── music-detector.ps1        # CoreAudio live audio/beat detector (Windows)
 ├── start.bat                 # Windows launcher (safe relative path + clears ELECTRON_RUN_AS_NODE)
 ├── package.json              # Scripts & dependencies (electron, three, @pixiv/three-vrm)
+├── package-lock.json         # Locked dependency versions
+├── LICENSE                   # Open-source license
 ├── .gitignore                # Clean Node/Electron/Windows ignore rules
 ├── README.md                 # Colorful open-source quick start guide
 ├── ARCHITECTURE.md           # This visual technical guide
 └── src/
     ├── index.html            # Transparent overlay shell + importmap
-    ├── styles.css            # Normal-weight bubbles, alerts, 4-sided fade-mask glass UI
+    ├── styles.css            # Normal-weight bubbles, alerts, frosted ice-glass Settings UI
     ├── app.js                # Three.js scene, VRM loader, raycaster, 30 FPS main loop
     ├── fsm.js                # 11-state Finite State Machine
     ├── physics.js            # Gravity, window edges, occlusion, drag-to-tab snapping
@@ -339,8 +341,8 @@ butterfly-companion/
     ├── assets/
     │   └── monika.vrm        # 3D VRM character model
     ├── effects/
-    │   ├── music-mode.js     # Procedural neon butterfly wings, headphones & floating notes
-    │   └── music-follow.js   # Slow velocity-clamped cursor-follow flight (135 px/s max)
+    │   ├── music-mode.js     # Neon butterfly wings, sparkles, headphones & floating notes
+    │   └── music-follow.js   # Slow cursor follow (135 px/s max) + 3s idle roaming
     ├── messages/
     │   ├── drag.js           # 50 messages while dragged
     │   ├── pain.js           # 50 messages on hard landing
@@ -356,8 +358,14 @@ butterfly-companion/
     ├── ui/
     │   ├── onboarding.js     # One-time 3-step welcome wizard
     │   ├── particles.js      # Popup-only Canvas 2D shatter/assemble transitions
-    │   ├── settings-panel.js # 2-tab Setting | Reminder popup (with Reset & Quit)
+    │   ├── settings-panel.js # 2-tab Setting | Reminder popup (quick presets, Reset & Quit)
     │   └── notifications.js  # Top-of-head alert bubble + Web Audio chime
-    └── utils/
-        └── shuffle-bag.js    # Fisher-Yates zero-repeat random bag
+    ├── utils/
+    │   └── shuffle-bag.js    # Fisher-Yates zero-repeat random bag
+    └── vendor/
+        └── three/
+            ├── loaders/
+            │   └── GLTFLoader.js           # Vendored Three.js GLTF/VRM loader
+            └── utils/
+                └── BufferGeometryUtils.js  # Vendored geometry helper
 ```
