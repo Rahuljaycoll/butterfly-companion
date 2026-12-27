@@ -10,6 +10,7 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Offline](https://img.shields.io/badge/Offline-Zero%20AI%2FLLM-10B981?style=for-the-badge)
 ![FPS](https://img.shields.io/badge/Capped-30%20FPS-F59E0B?style=for-the-badge)
+![CI](https://img.shields.io/github/actions/workflow/status/Rahuljaycoll/butterfly-companion/ci.yml?branch=main&style=for-the-badge&label=CI)
 
 [Quick Start](#quick-start-windows) · [Features](#features) · [Controls](#controls) · [Graphical Architecture](ARCHITECTURE.md)
 
@@ -47,8 +48,11 @@ Or simply double-click **`start.bat`** (clears `ELECTRON_RUN_AS_NODE` automatica
 # Debug overlays (taskbar floor, window edges, live FSM HUD)
 npm run start:debug
 
-# Syntax check core modules
+# Syntax check all modules
 npm run check
+
+# Run automated unit tests (Node built-in test runner)
+npm test
 ```
 
 ---
@@ -81,6 +85,13 @@ npm run check
 - **Edit Dialogue:** Update arrays in `src/messages/{drag,pain,sit,kungfu}.js`.
 - **Edit Seated Animations:** Customize poses & morphs in `src/sit/gestures.js` and `src/sit/expressions.js`.
 - **Tune Music Wings & Speed:** Adjust size/colors in `src/effects/music-mode.js` and `MAX_MUSIC_FLY_SPEED` in `src/effects/music-follow.js`.
+
+---
+
+## Assets & Model Licensing
+
+- The included `src/assets/monika.vrm` file is bundled for demo/personal preview only. Before redistributing or publishing derivatives, verify the model's original VRoid/creator license or replace it with your own VRM 1.0/0.x model.
+- Source code is licensed under the [MIT License](LICENSE).
 
 ---
 

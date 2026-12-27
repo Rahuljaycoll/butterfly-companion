@@ -6,7 +6,8 @@
   "scripts": {
     "start": "electron .",
     "start:debug": "electron . --debug",
-    "check": "node --check main.js && node --check preload.js && node --check src/physics.js && node --check src/fsm.js && node --check src/animator.js && node --check src/app.js"
+    "check": "node --check main.js && node --check preload.js && node --check src/physics.js && node --check src/fsm.js && node --check src/animator.js && node --check src/app.js && node --check src/services/alerts.js && node --check src/settings/store.js && node --check src/utils/shuffle-bag.js && node --check src/effects/music-mode.js && node --check src/effects/music-follow.js && node --check src/ui/notifications.js && node --check src/ui/onboarding.js && node --check src/ui/particles.js && node --check src/ui/settings-panel.js",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "@pixiv/three-vrm": "^3.3.3",

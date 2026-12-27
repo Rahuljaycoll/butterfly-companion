@@ -320,6 +320,9 @@ This project prevents that permanently:
 
 ```text
 butterfly-companion/
+├── .github/
+│   └── workflows/
+│       └── ci.yml            # GitHub Actions CI (syntax check + unit tests)
 ├── main.js                   # Electron main process, tray, IPC, window/cursor/music pipes
 ├── preload.js                # Safe contextBridge IPC wrapper
 ├── win-tracker.ps1           # Win32/DWM window bounds tracker (Windows)
@@ -331,6 +334,10 @@ butterfly-companion/
 ├── .gitignore                # Clean Node/Electron/Windows ignore rules
 ├── README.md                 # Colorful open-source quick start guide
 ├── ARCHITECTURE.md           # This visual technical guide
+├── tests/                    # Automated Node unit tests (npm test)
+│   ├── alerts.test.mjs       # Battery (every 1% drop), onboarding block & interval reminders
+│   ├── physics-fsm.test.mjs  # Drag-to-tab snapping, sit timing stagger & shuffle bags
+│   └── music-flight.test.mjs # Speed clamp (135 px/s max) & 3s idle roaming
 └── src/
     ├── index.html            # Transparent overlay shell + importmap
     ├── styles.css            # Normal-weight bubbles, alerts, frosted ice-glass Settings UI
